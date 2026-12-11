@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Educational XML schema, NOT the official XML-TAF grammar. -->
+<testModel name="toy_robot">
+  <parameter name="speed" values="1;2;3;4;5;6" />
+  <parameter name="distance" values="2;4;6;8;10;12;14;16;18;20" />
+  <parameter name="latency" values="1;2;3;4;5" />
+  <parameter name="wet" values="0;1" />
+  <parameter name="grip" values="2;3;4;5;6;7;8" />
+  <parameter name="load" values="0;1;2;3" />
+  <constraint if_field="wet" if_equals="1" then_field="grip" op="le" value="4" />
+  <constraint if_field="wet" if_equals="0" then_field="grip" op="ge" value="5" />
+</testModel>

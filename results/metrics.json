@@ -1,0 +1,32 @@
+{
+  "backend": "enumerate",
+  "synthetic_cases": 8400,
+  "train_cases": 5880,
+  "held_out_cases": 2520,
+  "held_out_failing_cases": 316,
+  "failure_rate": 0.12523809523809523,
+  "metrics": [
+    {
+      "method": "Random (100 runs)",
+      "recall_at_10pct": 0.10025316455696202,
+      "recall_at_20pct": 0.1974367088607595,
+      "recall_at_50pct": 0.4942721518987344
+    },
+    {
+      "method": "Logistic regression",
+      "average_precision": 0.47890219151552693,
+      "roc_auc": 0.9308664913046475,
+      "recall_at_10pct": 0.40822784810126583,
+      "recall_at_20pct": 0.8670886075949367,
+      "recall_at_50pct": 1.0
+    },
+    {
+      "method": "Random forest",
+      "average_precision": 0.9806312754043687,
+      "roc_auc": 0.9965798662960326,
+      "recall_at_10pct": 0.7943037974683544,
+      "recall_at_20pct": 0.9968354430379747,
+      "recall_at_50pct": 1.0
+    }
+  ]
+}
